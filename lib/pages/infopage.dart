@@ -1,4 +1,5 @@
 import 'package:bank/content/contentinfo.dart';
+import 'package:bank/pages/questionpage.dart';
 import 'package:bank/utils/theme.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:material_ui/material_ui.dart';
@@ -25,7 +26,15 @@ class Infopage extends StatelessWidget {
                 children: [
                   Text("Заказы", style: TextStyle(fontSize: 16)),
                   Spacer(),
-                  SvgPicture.asset(SvgIcon.questionIcon, width: 24, height: 24),
+                  GestureDetector(
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => const QuestionPage()),
+                      );
+                    },
+                    child: SvgPicture.asset(SvgIcon.questionIcon, width: 24, height: 24),
+                  ),
                 ],
               ),
             ],

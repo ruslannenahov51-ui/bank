@@ -11,13 +11,13 @@ class TheCardContent extends StatelessWidget {
       children: const [
         CardPrice(
           name: "Ежемесячная",
-          description: "Et consectetur commodo ut consectetur ex nulla voluptate commodo ipsum incididunt qui dolor.",
+          description: "Москва, Симферопольский проезд 10 кв 66",
           price: "9 900",
           imagePath: "assets/png/process.png",
         ),
         CardPrice(
           name: "Фикс.  30/40",
-          description: "Et consectetur commodo ut consectetur ex nulla voluptate commodo ipsum incididunt qui dolor.",
+          description: "Москва, Азовская, 15 / 22",
           price: "13 900",
           imagePath: "assets/png/finished.png",
         ),
